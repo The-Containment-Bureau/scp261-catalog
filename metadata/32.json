@@ -1,0 +1,55 @@
+{
+  "name": "Charm Mints #32",
+  "description": "A small pack of peppermint-flavored mints. Consumption of a mint temporarily grants fluency in an unexplained language. The wrapper exhibits language and symbology that mirror ancient South American script.\n\nEFFECT: Upon consumption, the mints grant the consumer the ability to speak and understand an unknown language fluently. This effect is temporary and fades after 15 minutes.\nANOMALOUS PROPERTIES: Subjects report temporary fluency in an unfamiliar language, which fades within approximately 15 minutes.\nTASTE: Peppermint with an underlying taste of earth and herbs, described as both refreshing and oddly rustic.\nPACKAGING: The package is a small rectangular box, slightly worn, with a faded green color. The lid features swirling circular motifs and unreadable glyphs in a script resembling Quechua. 'Charm Mints' is printed boldly in white along with a symbol reminiscent of an ancient artifact.\n\nRESEARCHER NOTE: If only these could help with our budget meetings.\n\nDispensed by SCP-261 on 2026-12-02 — edition #32 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/32.jpg",
+  "external_url": "https://scp261.org/item/charm-mints",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "candy"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "harmless"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "Quechua"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-flavor"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "language-effect"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1796217803,
+      "display_type": "date"
+    }
+  ]
+}

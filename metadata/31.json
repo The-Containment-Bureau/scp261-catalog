@@ -1,0 +1,59 @@
+{
+  "name": "Nano Repair Wheel #31",
+  "description": "An intricately designed mechanical device resembling a multi-colored gear wheel, housed in a transparent box. Upon winding, the device emits a faint luminescent glow and functions by speeding up tissue repair processes for minor injuries.\n\nEFFECT: Accelerates the healing of minor cuts and abrasions, reducing pain and promoting rapid skin regeneration.\nANOMALOUS PROPERTIES: When wound and placed in proximity to superficial wounds, the device emits a faint glow and accelerates the natural healing process, closing wounds within minutes.\nTASTE: N/A\nPACKAGING: A small, clear plastic box containing a colorful, intricate gear mechanism shaped like a wheel. The label reads \"ナノ修理ホイール,\" with a rotating arrow symbol. Metallic and glossy accents are visible through the packaging, drawing attention to its delicate components.\n\nRESEARCHER NOTE: Handy for paper cuts and minor lab mishaps, though one should avoid attempting surgery with it just yet.\n\nDispensed by SCP-261 on 2026-12-02 — edition #31 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/31.jpg",
+  "external_url": "https://scp261.org/item/nano-repair-wheel",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "device"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "Japanese"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-chemistry"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "healing"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "tech-anomaly"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1796205864,
+      "display_type": "date"
+    }
+  ]
+}

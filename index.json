@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 30,
+  "count": 32,
   "items": [
     {
       "edition": 1,
@@ -426,6 +426,34 @@
       "imageSha256": "539c7f5e3b839263b8c905084133453e4284dbefba0c5a6954c3740508a5e4e5",
       "itemPage": "https://scp261.org/item/lurker-rotary-phone",
       "recordUri": "https://scp261.org/api/records/30"
+    },
+    {
+      "edition": 31,
+      "itemId": "nano-repair-wheel",
+      "name": "Nano Repair Wheel #31",
+      "rarity": "Common",
+      "category": "device",
+      "dispensedAt": "2026-12-02T10:04:24.853Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/31.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/31.jpg",
+      "imageBytes": 70412,
+      "imageSha256": "f0ebefd8c2de2eac9fb91bf9403b8dfa290e6836278cdf5ef23ca3ae42b867fa",
+      "itemPage": "https://scp261.org/item/nano-repair-wheel",
+      "recordUri": "https://scp261.org/api/records/31"
+    },
+    {
+      "edition": 32,
+      "itemId": "charm-mints",
+      "name": "Charm Mints #32",
+      "rarity": "Common",
+      "category": "candy",
+      "dispensedAt": "2026-12-02T13:23:23.362Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/32.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/32.jpg",
+      "imageBytes": 66506,
+      "imageSha256": "3026cf58196cf7e335176b353e1ae0729465e687b4660f0dfda53b0aad9c41e8",
+      "itemPage": "https://scp261.org/item/charm-mints",
+      "recordUri": "https://scp261.org/api/records/32"
     }
   ]
 }
