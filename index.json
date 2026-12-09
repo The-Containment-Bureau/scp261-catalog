@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 32,
+  "count": 33,
   "items": [
     {
       "edition": 1,
@@ -454,6 +454,20 @@
       "imageSha256": "3026cf58196cf7e335176b353e1ae0729465e687b4660f0dfda53b0aad9c41e8",
       "itemPage": "https://scp261.org/item/charm-mints",
       "recordUri": "https://scp261.org/api/records/32"
+    },
+    {
+      "edition": 33,
+      "itemId": "dimensional-flask",
+      "name": "Dimensional Flask #33",
+      "rarity": "Common",
+      "category": "drink",
+      "dispensedAt": "2026-12-09T14:05:24.763Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/33.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/33.jpg",
+      "imageBytes": 84317,
+      "imageSha256": "3e32c69e7ceb42a87f38aea3c98af53328e4ca51cb73351b6b9d81d7f5564d06",
+      "itemPage": "https://scp261.org/item/dimensional-flask",
+      "recordUri": "https://scp261.org/api/records/33"
     }
   ]
 }

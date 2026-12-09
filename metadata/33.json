@@ -1,0 +1,55 @@
+{
+  "name": "Dimensional Flask #33",
+  "description": "A ceramic flask with a cork stopper containing an indeterminate liquid. The packaging features swirling patterns and inscriptions that defy any current linguistic analysis.\n\nEFFECT: Consumption results in a brief experience of altered spatial perception, causing minor disorientation.\nANOMALOUS PROPERTIES: Contents fluctuate between states of matter unpredictably, occasionally phasing out of its dimension before returning.\nTASTE: Described as both sweet and savory, with an indefinable note that varies with each sip.\nPACKAGING: A small ceramic flask with swirling blue and white patterns. The surface features engravings of symbols and glyphs in an unidentified script.\n\nRESEARCHER NOTE: Not recommended before operating heavy machinery or navigating long hallways.\n\nDispensed by SCP-261 on 2026-12-09 — edition #33 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/33.jpg",
+  "external_url": "https://scp261.org/item/dimensional-flask",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "drink"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "unknown"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-flavor"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "dimensional"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1796825124,
+      "display_type": "date"
+    }
+  ]
+}

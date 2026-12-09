@@ -79,7 +79,7 @@ with nothing newly dispensed produces no diff.
 
 ## Size, and when it becomes a problem
 
-32 item(s), 2.6 MB of images — an average of
+33 item(s), 2.7 MB of images — an average of
 **83 KB per item**, committed to git history that
 cannot be pruned without a rewrite. At that weight:
 
@@ -90,7 +90,7 @@ cannot be pruned without a rewrite. At that weight:
 
 GitHub recommends staying under 1 GB and starts warning above 5 GB, so at the current image
 weight this repository leaves the comfortable range somewhere around
-**12,631 items**. The fix is upstream, at
+**12,634 items**. The fix is upstream, at
 generation time: smaller images make both the site and this mirror lighter. It is deliberately
 *not* done here — the whole point of this copy is that its bytes are identical to what the
 site serves, verifiable by the SHA-256 above. Re-encoding here would break that.
@@ -131,3 +131,4 @@ site serves, verifiable by the SHA-256 above. Re-encoding here would break that.
 | 30 | [Lurker Rotary Phone #30](https://scp261.org/item/lurker-rotary-phone) | Legendary | device | 2026-11-26 | [json](metadata/30.json) | `539c7f5e3b839263` |
 | 31 | [Nano Repair Wheel #31](https://scp261.org/item/nano-repair-wheel) | Common | device | 2026-12-02 | [json](metadata/31.json) | `f0ebefd8c2de2eac` |
 | 32 | [Charm Mints #32](https://scp261.org/item/charm-mints) | Common | candy | 2026-12-02 | [json](metadata/32.json) | `3026cf58196cf7e3` |
+| 33 | [Dimensional Flask #33](https://scp261.org/item/dimensional-flask) | Common | drink | 2026-12-09 | [json](metadata/33.json) | `3e32c69e7ceb42a8` |
