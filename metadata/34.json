@@ -1,0 +1,55 @@
+{
+  "name": "Thought Crumbs #34",
+  "description": "A small foil bag containing irregularly shaped, crunchy morsels, each with a grainy texture reminiscent of sand. The packaging bears a mix of hieroglyphics and modern design elements, creating a juxtaposition of ancient and contemporary.\n\nEFFECT: Upon consuming the snack, subjects displayed increased suggestibility, following verbal suggestions or ideas with a reduced sense of doubt for approximately 15 minutes.\nANOMALOUS PROPERTIES: Induces mild suggestibility in individuals, making them more open to influence or persuasion shortly after consumption.\nTASTE: A complex mixture of spices commonly found in Middle Eastern cuisine, with a slightly bitter aftertaste.\nPACKAGING: A small foil bag featuring faded, ancient hieroglyphics entwined with modern graphic elements. The background is a dusty sand color with scattered geometric patterns. Printed in simple font: 'Thought Crumbs'.\n\nRESEARCHER NOTE: Might be handy during negotiations or for getting that stubborn vending machine to issue the right change.\n\nDispensed by SCP-261 on 2026-12-14 — edition #34 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/34.jpg",
+  "external_url": "https://scp261.org/item/thought-crumbs",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "snack"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "Arabic"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-flavor"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "mind-control"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1797241522,
+      "display_type": "date"
+    }
+  ]
+}

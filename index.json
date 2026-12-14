@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 33,
+  "count": 35,
   "items": [
     {
       "edition": 1,
@@ -468,6 +468,34 @@
       "imageSha256": "3e32c69e7ceb42a87f38aea3c98af53328e4ca51cb73351b6b9d81d7f5564d06",
       "itemPage": "https://scp261.org/item/dimensional-flask",
       "recordUri": "https://scp261.org/api/records/33"
+    },
+    {
+      "edition": 34,
+      "itemId": "thought-crumbs",
+      "name": "Thought Crumbs #34",
+      "rarity": "Common",
+      "category": "snack",
+      "dispensedAt": "2026-12-14T09:45:22.025Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/34.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/34.jpg",
+      "imageBytes": 59177,
+      "imageSha256": "3172dcb821b2e7f81d56ba0435f3c39deb057e1673fc38b1b0652a49f069daa8",
+      "itemPage": "https://scp261.org/item/thought-crumbs",
+      "recordUri": "https://scp261.org/api/records/34"
+    },
+    {
+      "edition": 35,
+      "itemId": "void-crackers",
+      "name": "Void Crackers #35",
+      "rarity": "Common",
+      "category": "snack",
+      "dispensedAt": "2026-12-14T18:21:14.196Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/35.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/35.jpg",
+      "imageBytes": 37225,
+      "imageSha256": "f04f8994ad38d5dc124075f849512527c06ee410622bb62bb963724b443289e6",
+      "itemPage": "https://scp261.org/item/void-crackers",
+      "recordUri": "https://scp261.org/api/records/35"
     }
   ]
 }

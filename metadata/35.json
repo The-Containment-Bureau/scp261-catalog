@@ -1,0 +1,59 @@
+{
+  "name": "Void Crackers #35",
+  "description": "The product contains dozens of thin, square crackers that appear ordinary but quickly exude a subtle darkness. The packaging carries faintly luminous glyphs that defy identification and seem to distort peripheral vision.\n\nEFFECT: Consuming a full serving results in immediate disintegration of the consumer within five minutes, leaving behind only a thin layer of fine dust.\nANOMALOUS PROPERTIES: When opened, the box emits a faint, eerie hum. Consumption of the crackers causes intense hallucinations followed by disintegration into dust if a full serving is consumed.\nTASTE: A bland, chalky texture with a disturbingly metallic aftertaste.\nPACKAGING: A flat, matte-black cardboard box with a mysterious, abstract pattern on the surface. The box is adorned with iridescent glyphs that occasionally shift, changing their shape slightly at unpredictable intervals.\n\nRESEARCHER NOTE: Not recommended for human consumption unless drastic population reduction is required.\n\nDispensed by SCP-261 on 2026-12-14 — edition #35 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/35.jpg",
+  "external_url": "https://scp261.org/item/void-crackers",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "snack"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "lethal"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "untranslatable glyphs"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-flavor"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "dimensional"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "lethal"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 35,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1797272474,
+      "display_type": "date"
+    }
+  ]
+}
