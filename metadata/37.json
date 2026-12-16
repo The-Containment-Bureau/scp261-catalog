@@ -1,0 +1,55 @@
+{
+  "name": "Expanding Bites #37",
+  "description": "A box of nondescript, small brown pellets originally compact inside the packaging. Upon exposure to air, each pellet rapidly increases in volume, demonstrating a mild size anomaly. The expanded material exhibits an unusual, but not harmful, aroma.\n\nEFFECT: Upon opening the package, each piece of the snack expands significantly, potentially filling a small room if not contained.\nANOMALOUS PROPERTIES: Each snack piece expands approximately tenfold when exposed to air.\nTASTE: Described as having an earthy, slightly metallic flavor with a hint of salt.\nPACKAGING: A dull brown cardboard box, rectangular in shape, with faded Cyrillic lettering and a simple logo depicting an expanding circle. The box surface appears weathered, with faint geometric patterns resembling Soviet-era design. The words \"Expanding Bites\" are printed below in smaller text.\n\nRESEARCHER NOTE: Perfect for parties if you don't mind redecorating.\n\nDispensed by SCP-261 on 2026-12-16 — edition #37 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/37.jpg",
+  "external_url": "https://scp261.org/item/expanding-bites",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "snack"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "Russian"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-biology"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "size-anomaly"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 37,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1797429686,
+      "display_type": "date"
+    }
+  ]
+}

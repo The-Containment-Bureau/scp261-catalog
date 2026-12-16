@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 36,
+  "count": 37,
   "items": [
     {
       "edition": 1,
@@ -510,6 +510,20 @@
       "imageSha256": "b76e65a7fd6b738ba3a48de39de353bf696faabb8645f24d2ae4f82428448027",
       "itemPage": "https://scp261.org/item/twisted-harvest",
       "recordUri": "https://scp261.org/api/records/36"
+    },
+    {
+      "edition": 37,
+      "itemId": "expanding-bites",
+      "name": "Expanding Bites #37",
+      "rarity": "Common",
+      "category": "snack",
+      "dispensedAt": "2026-12-16T14:01:26.144Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/37.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/37.jpg",
+      "imageBytes": 65354,
+      "imageSha256": "d67c6d0a18a3b96089fa6e79b10c5ec72ea6ce672ace089119bb078231cd826f",
+      "itemPage": "https://scp261.org/item/expanding-bites",
+      "recordUri": "https://scp261.org/api/records/37"
     }
   ]
 }

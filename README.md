@@ -79,7 +79,7 @@ with nothing newly dispensed produces no diff.
 
 ## Size, and when it becomes a problem
 
-36 item(s), 2.9 MB of images — an average of
+37 item(s), 2.9 MB of images — an average of
 **82 KB per item**, committed to git history that
 cannot be pruned without a rewrite. At that weight:
 
@@ -90,7 +90,7 @@ cannot be pruned without a rewrite. At that weight:
 
 GitHub recommends staying under 1 GB and starts warning above 5 GB, so at the current image
 weight this repository leaves the comfortable range somewhere around
-**12,779 items**. The fix is upstream, at
+**12,856 items**. The fix is upstream, at
 generation time: smaller images make both the site and this mirror lighter. It is deliberately
 *not* done here — the whole point of this copy is that its bytes are identical to what the
 site serves, verifiable by the SHA-256 above. Re-encoding here would break that.
@@ -135,3 +135,4 @@ site serves, verifiable by the SHA-256 above. Re-encoding here would break that.
 | 34 | [Thought Crumbs #34](https://scp261.org/item/thought-crumbs) | Common | snack | 2026-12-14 | [json](metadata/34.json) | `3172dcb821b2e7f8` |
 | 35 | [Void Crackers #35](https://scp261.org/item/void-crackers) | Common | snack | 2026-12-14 | [json](metadata/35.json) | `f04f8994ad38d5dc` |
 | 36 | [Twisted Harvest #36](https://scp261.org/item/twisted-harvest) | Common | meal | 2026-12-15 | [json](metadata/36.json) | `b76e65a7fd6b738b` |
+| 37 | [Expanding Bites #37](https://scp261.org/item/expanding-bites) | Common | snack | 2026-12-16 | [json](metadata/37.json) | `d67c6d0a18a3b960` |
