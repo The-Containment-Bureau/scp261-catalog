@@ -1,0 +1,59 @@
+{
+  "name": "Twisted Harvest #36",
+  "description": "A compartmentalized bento box containing various plant-based meals. Each section features an array of vibrant, distorted vegetables that appear to pulsate slowly. When consumed, the contents induce temporary plant limb transformation.\n\nEFFECT: Grants temporary photosynthetic ability via limb transformation into plant form.\nANOMALOUS PROPERTIES: Upon consumption, subjects report a temporary transformation of one of their limbs into a plant-like appendage, complete with photosynthetic capabilities. This effect lasts for approximately 24 hours.\nTASTE: Savory with an undertone of earthy bitterness.\nPACKAGING: A transparent bento box with compartments showcasing compartmentalized sections of various hues. Each section is sealed with vacuum-packed film displaying swirling glyphs and images of misshapen vegetables.\n\nRESEARCHER NOTE: Initial testers had difficulty using utensils with vine arms. Propose testing indoors to monitor sunlight effects.\n\nDispensed by SCP-261 on 2026-12-15 — edition #36 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/36.jpg",
+  "external_url": "https://scp261.org/item/twisted-harvest",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "meal"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "Icelandic"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-biology"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "body-horror"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "transformation"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1797347756,
+      "display_type": "date"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 35,
+  "count": 36,
   "items": [
     {
       "edition": 1,
@@ -496,6 +496,20 @@
       "imageSha256": "f04f8994ad38d5dc124075f849512527c06ee410622bb62bb963724b443289e6",
       "itemPage": "https://scp261.org/item/void-crackers",
       "recordUri": "https://scp261.org/api/records/35"
+    },
+    {
+      "edition": 36,
+      "itemId": "twisted-harvest",
+      "name": "Twisted Harvest #36",
+      "rarity": "Common",
+      "category": "meal",
+      "dispensedAt": "2026-12-15T15:15:56.588Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/36.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/36.jpg",
+      "imageBytes": 123880,
+      "imageSha256": "b76e65a7fd6b738ba3a48de39de353bf696faabb8645f24d2ae4f82428448027",
+      "itemPage": "https://scp261.org/item/twisted-harvest",
+      "recordUri": "https://scp261.org/api/records/36"
     }
   ]
 }
