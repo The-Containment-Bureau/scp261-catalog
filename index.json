@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 37,
+  "count": 38,
   "items": [
     {
       "edition": 1,
@@ -524,6 +524,20 @@
       "imageSha256": "d67c6d0a18a3b96089fa6e79b10c5ec72ea6ce672ace089119bb078231cd826f",
       "itemPage": "https://scp261.org/item/expanding-bites",
       "recordUri": "https://scp261.org/api/records/37"
+    },
+    {
+      "edition": 38,
+      "itemId": "polar-anatomy-drink",
+      "name": "Polar Anatomy Drink #38",
+      "rarity": "Common",
+      "category": "drink",
+      "dispensedAt": "2026-12-23T09:33:59.681Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/38.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/38.jpg",
+      "imageBytes": 56190,
+      "imageSha256": "71f1f4fabfd1a5b46363af2c5a61cd57a83117d39bb07fb81b2d1ec3d52ee61a",
+      "itemPage": "https://scp261.org/item/polar-anatomy-drink",
+      "recordUri": "https://scp261.org/api/records/38"
     }
   ]
 }

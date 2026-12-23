@@ -1,0 +1,55 @@
+{
+  "name": "Polar Anatomy Drink #38",
+  "description": "A drink packaged in a paper carton, patterned with iceberg motifs and anatomical illustrations. The liquid within changes essence to provide flavors akin to human organs, without lasting effects.\n\nEFFECT: Brief sensation of tasting various human organs in sequence. No physical transformation occurs.\nANOMALOUS PROPERTIES: Upon consumption, the drink alternates flavors, simulating the tastes of various human organs—spleen, liver, intestine—though it causes no harm or altered physiology.\nTASTE: Each sip distinctly mimics the taste and texture of human anatomical components.\nPACKAGING: A rectangular paper carton with a stylized iceberg design covering most of the surface. The name \"Polar Anatomy Drink\" is printed in bold white font, accompanied by small, intricate symbols resembling human ribs and a spine illustrated along the sides.\n\nRESEARCHER NOTE: Finally, an educational beverage for those pre-med students with iron stomachs.\n\nDispensed by SCP-261 on 2026-12-23 — edition #38 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/38.jpg",
+  "external_url": "https://scp261.org/item/polar-anatomy-drink",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Category",
+      "value": "drink"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "English"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anatomically-edible"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "anomalous-flavor"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 38,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1798018439,
+      "display_type": "date"
+    }
+  ]
+}
