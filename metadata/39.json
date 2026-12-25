@@ -1,0 +1,55 @@
+{
+  "name": "Emotion Mites #39",
+  "description": "Contained in a small plastic vessel, Emotion Mites are minuscule living creatures that emit pheromones capable of inducing a wide range of emotions in humans nearby. The mites exhibit no specific behavior or feeding patterns, and their emotional effects are temporary.\n\nEFFECT: Presence of mites causes fluctuating emotional states, ranging from joy to melancholy, within a 5-meter radius.\nANOMALOUS PROPERTIES: The creatures induce a spectrum of emotions in nearby humans through pheromones.\nTASTE: N/A\nPACKAGING: A small, transparent plastic container with tiny air holes and a vibrant label displaying cartoonish mites in varying emotional states. The label reads \"Emotion Mites: Experience the Spectrum!\" in a playful font.\n\nRESEARCHER NOTE: Would make a great icebreaker at parties, though not recommended for serious negotiations.\n\nDispensed by SCP-261 on 2026-12-24 — edition #39 of the permanent record.",
+  "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/39.jpg",
+  "external_url": "https://scp261.org/item/emotion-mites",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Category",
+      "value": "creature"
+    },
+    {
+      "trait_type": "Danger Level",
+      "value": "mild"
+    },
+    {
+      "trait_type": "Power State",
+      "value": "powered"
+    },
+    {
+      "trait_type": "Packaging Language",
+      "value": "English"
+    },
+    {
+      "trait_type": "Sentient",
+      "value": "No"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "emotion-effect"
+    },
+    {
+      "trait_type": "Trait",
+      "value": "living-creature"
+    },
+    {
+      "trait_type": "Price (JPY)",
+      "value": 261,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Edition",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Dispensed",
+      "value": 1798132638,
+      "display_type": "date"
+    }
+  ]
+}

@@ -79,7 +79,7 @@ with nothing newly dispensed produces no diff.
 
 ## Size, and when it becomes a problem
 
-38 item(s), 3.0 MB of images — an average of
+39 item(s), 3.1 MB of images — an average of
 **81 KB per item**, committed to git history that
 cannot be pruned without a rewrite. At that weight:
 
@@ -90,7 +90,7 @@ cannot be pruned without a rewrite. At that weight:
 
 GitHub recommends staying under 1 GB and starts warning above 5 GB, so at the current image
 weight this repository leaves the comfortable range somewhere around
-**12,968 items**. The fix is upstream, at
+**13,008 items**. The fix is upstream, at
 generation time: smaller images make both the site and this mirror lighter. It is deliberately
 *not* done here — the whole point of this copy is that its bytes are identical to what the
 site serves, verifiable by the SHA-256 above. Re-encoding here would break that.
@@ -137,3 +137,4 @@ site serves, verifiable by the SHA-256 above. Re-encoding here would break that.
 | 36 | [Twisted Harvest #36](https://scp261.org/item/twisted-harvest) | Common | meal | 2026-12-15 | [json](metadata/36.json) | `b76e65a7fd6b738b` |
 | 37 | [Expanding Bites #37](https://scp261.org/item/expanding-bites) | Common | snack | 2026-12-16 | [json](metadata/37.json) | `d67c6d0a18a3b960` |
 | 38 | [Polar Anatomy Drink #38](https://scp261.org/item/polar-anatomy-drink) | Common | drink | 2026-12-23 | [json](metadata/38.json) | `71f1f4fabfd1a5b4` |
+| 39 | [Emotion Mites #39](https://scp261.org/item/emotion-mites) | Uncommon | creature | 2026-12-24 | [json](metadata/39.json) | `a63dea478d13e5d7` |

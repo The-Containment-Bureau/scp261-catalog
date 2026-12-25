@@ -5,7 +5,7 @@
     "external_link": "https://scp261.org"
   },
   "source": "https://scp261.org/api/records",
-  "count": 38,
+  "count": 39,
   "items": [
     {
       "edition": 1,
@@ -538,6 +538,20 @@
       "imageSha256": "71f1f4fabfd1a5b46363af2c5a61cd57a83117d39bb07fb81b2d1ec3d52ee61a",
       "itemPage": "https://scp261.org/item/polar-anatomy-drink",
       "recordUri": "https://scp261.org/api/records/38"
+    },
+    {
+      "edition": 39,
+      "itemId": "emotion-mites",
+      "name": "Emotion Mites #39",
+      "rarity": "Uncommon",
+      "category": "creature",
+      "dispensedAt": "2026-12-24T17:17:18.077Z",
+      "metadata": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/metadata/39.json",
+      "image": "https://raw.githubusercontent.com/The-Containment-Bureau/scp261-catalog/main/images/39.jpg",
+      "imageBytes": 72741,
+      "imageSha256": "a63dea478d13e5d77f1a665ae21ebded05a26b8a35bb16d757177d62babce6e7",
+      "itemPage": "https://scp261.org/item/emotion-mites",
+      "recordUri": "https://scp261.org/api/records/39"
     }
   ]
 }
